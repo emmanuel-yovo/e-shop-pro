@@ -108,6 +108,15 @@ export function Header() {
                 {n.label}
               </Link>
             ))}
+            {!user && (
+              <Link
+                to="/auth"
+                onClick={() => setOpen(false)}
+                className="px-3 py-3 text-sm hover:bg-secondary rounded-md transition-smooth"
+              >
+                Sign in
+              </Link>
+            )}
           </nav>
         </div>
       )}
