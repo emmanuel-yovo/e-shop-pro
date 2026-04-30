@@ -1,0 +1,65 @@
+{
+  "nav": {
+    "shop": "Shop",
+    "new": "New",
+    "stories": "Stories",
+    "signIn": "Sign in",
+    "signOut": "Sign out",
+    "account": "Account",
+    "adminDashboard": "Admin dashboard",
+    "cart": "Cart",
+    "menu": "Menu"
+  },
+  "home": {
+    "eyebrow": "Spring Collection · 2026",
+    "titleA": "Objects of",
+    "titleEm": "quiet",
+    "titleB": "intent.",
+    "lede": "A curated catalogue of audio, apparel, and home essentials — designed to last, finished by hand, shipped carbon-neutral.",
+    "shopCta": "Shop the collection",
+    "storyCta": "Our story",
+    "editorPick": "Editor's pick",
+    "editorTitle": "Aura Headphones",
+    "editorSub": "Tuned for stillness.",
+    "featuredEyebrow": "Featured",
+    "featuredTitle": "Hand-picked this month.",
+    "viewAll": "View all",
+    "storyTitleA": "Made slowly,",
+    "storyTitleEm": "on purpose.",
+    "storyP1": "Every product in our catalogue is sourced from a small studio we know by name. We meet the makers, we visit the workshops, we understand the process from raw material to finished object.",
+    "storyP2": "That means smaller batches, longer lead times, and pieces that age well — the kind you keep, repair, and pass on rather than replace.",
+    "newArrivals": "New arrivals."
+  },
+  "cart": {
+    "emptyTitle": "Your bag is empty.",
+    "emptySub": "Discover something worth keeping.",
+    "browse": "Browse the shop",
+    "title": "Your bag",
+    "remove": "Remove",
+    "summary": "Order summary",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping",
+    "free": "Free",
+    "total": "Total",
+    "checkout": "Checkout",
+    "taxNote": "Tax included where applicable."
+  },
+  "footer": {
+    "tagline": "Everyday objects designed with intent. Carbon-neutral shipping, free 30-day returns.",
+    "shop": "Shop",
+    "all": "All products",
+    "newArrivals": "New arrivals",
+    "gift": "Gift cards",
+    "care": "Care",
+    "shippingLink": "Shipping",
+    "returns": "Returns",
+    "contact": "Contact",
+    "rights": "© {{year}} E-Shop Pro. Crafted with care.",
+    "legal": "Privacy · Terms · Cookies"
+  },
+  "lang": {
+    "label": "Language",
+    "en": "English",
+    "fr": "Français"
+  }
+}

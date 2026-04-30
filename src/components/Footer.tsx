@@ -1,4 +1,7 @@
+import { useTranslation } from "react-i18next";
+
 export function Footer() {
+  const { t } = useTranslation();
   return (
     <footer className="border-t border-border/50 mt-32">
       <div className="container py-16 grid gap-12 md:grid-cols-4">
@@ -7,30 +10,30 @@ export function Footer() {
             E·Shop<span className="text-accent">.</span>
           </div>
           <p className="mt-4 text-sm text-muted-foreground max-w-sm leading-relaxed">
-            Objets quotidiens conçus avec intention. Livraison neutre en carbone, retours gratuits sous 30 jours.
+            {t("footer.tagline")}
           </p>
         </div>
         <div>
-          <h4 className="font-sans text-xs uppercase tracking-widest text-muted-foreground mb-4">Shop</h4>
+          <h4 className="font-sans text-xs uppercase tracking-widest text-muted-foreground mb-4">{t("footer.shop")}</h4>
           <ul className="space-y-2 text-sm">
-            <li>All products</li>
-            <li>New arrivals</li>
-            <li>Gift cards</li>
+            <li>{t("footer.all")}</li>
+            <li>{t("footer.newArrivals")}</li>
+            <li>{t("footer.gift")}</li>
           </ul>
         </div>
         <div>
-          <h4 className="font-sans text-xs uppercase tracking-widest text-muted-foreground mb-4">Care</h4>
+          <h4 className="font-sans text-xs uppercase tracking-widest text-muted-foreground mb-4">{t("footer.care")}</h4>
           <ul className="space-y-2 text-sm">
-            <li>Shipping</li>
-            <li>Returns</li>
-            <li>Contact</li>
+            <li>{t("footer.shippingLink")}</li>
+            <li>{t("footer.returns")}</li>
+            <li>{t("footer.contact")}</li>
           </ul>
         </div>
       </div>
       <div className="border-t border-border/50">
         <div className="container py-6 flex flex-col md:flex-row justify-between gap-2 text-xs text-muted-foreground">
-          <span>© {new Date().getFullYear()} E-Shop Pro. Crafted with care.</span>
-          <span>Privacy · Terms · Cookies</span>
+          <span>{t("footer.rights", { year: new Date().getFullYear() })}</span>
+          <span>{t("footer.legal")}</span>
         </div>
       </div>
     </footer>

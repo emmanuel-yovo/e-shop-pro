@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { Minus, Plus, X, ShoppingBag } from "lucide-react";
+import { useTranslation } from "react-i18next";
 import { Layout } from "@/components/Layout";
 import { Button } from "@/components/ui/button";
 import { useCart } from "@/context/CartContext";
@@ -8,6 +9,7 @@ import { resolveProductImage } from "@/lib/productImage";
 
 const Cart = () => {
   const { items, subtotal, setQty, remove } = useCart();
+  const { t } = useTranslation();
   const shipping = subtotal > 100 || subtotal === 0 ? 0 : 9;
   const total = subtotal + shipping;
 
@@ -18,9 +20,9 @@ const Cart = () => {
           <div className="inline-flex h-20 w-20 items-center justify-center rounded-full surface-warm mb-6">
             <ShoppingBag className="h-8 w-8 text-muted-foreground" />
           </div>
-          <h1 className="font-display text-3xl font-medium mb-3">Your bag is empty.</h1>
-          <p className="text-muted-foreground mb-8">Discover something worth keeping.</p>
-          <Link to="/shop"><Button variant="hero" size="lg">Browse the shop</Button></Link>
+          <h1 className="font-display text-3xl font-medium mb-3">{t("cart.emptyTitle")}</h1>
+          <p className="text-muted-foreground mb-8">{t("cart.emptySub")}</p>
+          <Link to="/shop"><Button variant="hero" size="lg">{t("cart.browse")}</Button></Link>
         </div>
       </Layout>
     );
@@ -29,7 +31,7 @@ const Cart = () => {
   return (
     <Layout>
       <section className="container py-16">
-        <h1 className="font-display text-4xl md:text-5xl font-medium tracking-tight mb-12">Your bag</h1>
+        <h1 className="font-display text-4xl md:text-5xl font-medium tracking-tight mb-12">{t("cart.title")}</h1>
 
         <div className="grid lg:grid-cols-[1fr_380px] gap-12">
           <div className="space-y-6">
@@ -51,7 +53,7 @@ const Cart = () => {
                         {product.name}
                       </Link>
                     </div>
-                    <button onClick={() => remove(product.id)} aria-label="Remove" className="p-1 hover:bg-secondary rounded-full transition-smooth">
+                    <button onClick={() => remove(product.id)} aria-label={t("cart.remove")} className="p-1 hover:bg-secondary rounded-full transition-smooth">
                       <X className="h-4 w-4" />
                     </button>
                   </div>
@@ -73,19 +75,19 @@ const Cart = () => {
           </div>
 
           <aside className="lg:sticky lg:top-24 h-fit bg-card border border-border rounded-2xl p-8 shadow-soft">
-            <h2 className="font-display text-xl font-medium mb-6">Order summary</h2>
+            <h2 className="font-display text-xl font-medium mb-6">{t("cart.summary")}</h2>
             <div className="space-y-3 text-sm">
-              <div className="flex justify-between"><span className="text-muted-foreground">Subtotal</span><span className="tabular-nums">{formatPrice(subtotal)}</span></div>
-              <div className="flex justify-between"><span className="text-muted-foreground">Shipping</span><span className="tabular-nums">{shipping === 0 ? "Free" : formatPrice(shipping)}</span></div>
+              <div className="flex justify-between"><span className="text-muted-foreground">{t("cart.subtotal")}</span><span className="tabular-nums">{formatPrice(subtotal)}</span></div>
+              <div className="flex justify-between"><span className="text-muted-foreground">{t("cart.shipping")}</span><span className="tabular-nums">{shipping === 0 ? t("cart.free") : formatPrice(shipping)}</span></div>
             </div>
             <div className="border-t border-border my-6" />
             <div className="flex justify-between font-medium text-lg">
-              <span>Total</span><span className="tabular-nums">{formatPrice(total)}</span>
+              <span>{t("cart.total")}</span><span className="tabular-nums">{formatPrice(total)}</span>
             </div>
             <Link to="/checkout" className="block mt-8">
-              <Button variant="hero" size="lg" className="w-full">Checkout</Button>
+              <Button variant="hero" size="lg" className="w-full">{t("cart.checkout")}</Button>
             </Link>
-            <p className="text-xs text-muted-foreground text-center mt-4">Tax included where applicable.</p>
+            <p className="text-xs text-muted-foreground text-center mt-4">{t("cart.taxNote")}</p>
           </aside>
         </div>
       </section>
