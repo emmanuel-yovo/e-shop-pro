@@ -1,0 +1,65 @@
+{
+  "nav": {
+    "shop": "Boutique",
+    "new": "Nouveautés",
+    "stories": "Histoires",
+    "signIn": "Connexion",
+    "signOut": "Déconnexion",
+    "account": "Compte",
+    "adminDashboard": "Tableau admin",
+    "cart": "Panier",
+    "menu": "Menu"
+  },
+  "home": {
+    "eyebrow": "Collection Printemps · 2026",
+    "titleA": "Des objets à",
+    "titleEm": "l'intention",
+    "titleB": "tranquille.",
+    "lede": "Un catalogue choisi d'audio, de prêt-à-porter et d'essentiels pour la maison — conçus pour durer, finis à la main, livrés en neutralité carbone.",
+    "shopCta": "Découvrir la collection",
+    "storyCta": "Notre histoire",
+    "editorPick": "Coup de cœur",
+    "editorTitle": "Casque Aura",
+    "editorSub": "Accordé au silence.",
+    "featuredEyebrow": "À la une",
+    "featuredTitle": "Sélection du mois.",
+    "viewAll": "Tout voir",
+    "storyTitleA": "Fait lentement,",
+    "storyTitleEm": "avec intention.",
+    "storyP1": "Chaque produit de notre catalogue provient d'un petit atelier que nous connaissons par son nom. Nous rencontrons les artisans, visitons les ateliers et comprenons chaque étape, de la matière première à l'objet fini.",
+    "storyP2": "Cela signifie de plus petites séries, des délais plus longs, et des pièces qui vieillissent bien — celles que l'on garde, répare et transmet plutôt que de remplacer.",
+    "newArrivals": "Nouveautés."
+  },
+  "cart": {
+    "emptyTitle": "Votre panier est vide.",
+    "emptySub": "Découvrez quelque chose qui vaut la peine d'être gardé.",
+    "browse": "Parcourir la boutique",
+    "title": "Votre panier",
+    "remove": "Retirer",
+    "summary": "Récapitulatif",
+    "subtotal": "Sous-total",
+    "shipping": "Livraison",
+    "free": "Offerte",
+    "total": "Total",
+    "checkout": "Commander",
+    "taxNote": "TVA incluse le cas échéant."
+  },
+  "footer": {
+    "tagline": "Objets du quotidien conçus avec intention. Livraison neutre en carbone, retours gratuits sous 30 jours.",
+    "shop": "Boutique",
+    "all": "Tous les produits",
+    "newArrivals": "Nouveautés",
+    "gift": "Cartes cadeau",
+    "care": "Service",
+    "shippingLink": "Livraison",
+    "returns": "Retours",
+    "contact": "Contact",
+    "rights": "© {{year}} E-Shop Pro. Réalisé avec soin.",
+    "legal": "Confidentialité · CGU · Cookies"
+  },
+  "lang": {
+    "label": "Langue",
+    "en": "English",
+    "fr": "Français"
+  }
+}
